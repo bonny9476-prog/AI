@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>건강식 소개 - 초록식탁</title>
+  <meta name="description" content="샐러드, 곡물, 과일, 견과류 등 대표 건강식 소개">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">초록<span>식탁</span></a>
+      <nav class="nav">
+        <a href="index.html">홈</a>
+        <a class="active" href="foods.html">건강식</a>
+        <a href="tips.html">식습관 팁</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero small" style="background-image:url('https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=1600&q=70')">
+      <div class="container">
+        <h1>건강식 소개</h1>
+        <p>카테고리를 눌러 원하는 음식만 모아볼 수 있어요.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="filters">
+          <button class="on" data-filter="all">전체</button>
+          <button data-filter="salad">샐러드</button>
+          <button data-filter="grain">곡물</button>
+          <button data-filter="fruit">과일</button>
+          <button data-filter="nut">견과류</button>
+        </div>
+
+        <div class="grid cols-3">
+          <article class="card" data-cat="salad">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="채소 샐러드" loading="lazy"></div>
+            <div class="body"><h3>그린 샐러드</h3><p>잎채소와 토마토, 오이에 올리브유 드레싱을 곁들이면 열량은 낮고 포만감은 높습니다.</p><span class="tag">샐러드</span></div>
+          </article>
+          <article class="card" data-cat="salad">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=70" alt="샐러드 볼" loading="lazy"></div>
+            <div class="body"><h3>단백질 샐러드 볼</h3><p>닭가슴살, 달걀, 콩류를 더하면 한 끼 식사로 충분한 영양을 채울 수 있습니다.</p><span class="tag">샐러드</span></div>
+          </article>
+          <article class="card" data-cat="grain">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=70" alt="곡물 보울" loading="lazy"></div>
+            <div class="body"><h3>잡곡 보울</h3><p>현미, 귀리, 퀴노아 같은 통곡물은 식이섬유가 많아 천천히 소화되고 오래 든든합니다.</p><span class="tag">곡물</span></div>
+          </article>
+          <article class="card" data-cat="fruit">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=800&q=70" alt="과일 요거트" loading="lazy"></div>
+            <div class="body"><h3>과일 요거트 볼</h3><p>제철 과일과 무가당 요거트를 함께 먹으면 간단한 아침 식사나 간식이 됩니다.</p><span class="tag">과일</span></div>
+          </article>
+          <article class="card" data-cat="fruit">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=800&q=70" alt="신선한 과일" loading="lazy"></div>
+            <div class="body"><h3>제철 과일</h3><p>비타민과 항산화 성분이 풍부합니다. 주스보다는 통째로 먹는 것이 좋습니다.</p><span class="tag">과일</span></div>
+          </article>
+          <article class="card" data-cat="nut">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=800&q=70" alt="아몬드" loading="lazy"></div>
+            <div class="body"><h3>견과류 한 줌</h3><p>불포화지방산과 미네랄이 풍부합니다. 하루 한 줌(약 25g) 정도가 적당합니다.</p><span class="tag">견과류</span></div>
+          </article>
+          <article class="card" data-cat="salad">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=800&q=70" alt="병에 담은 샐러드" loading="lazy"></div>
+            <div class="body"><h3>병 샐러드</h3><p>곡물, 채소, 아보카도를 층층이 담아 두면 도시락이나 간편식으로 들고 다니기 좋습니다.</p><span class="tag">샐러드</span></div>
+          </article>
+          <article class="card" data-cat="grain">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="건강한 식탁" loading="lazy"></div>
+            <div class="body"><h3>통곡물 한 상</h3><p>통곡물 빵과 채소, 달걀을 곁들인 구성은 바쁜 아침에도 준비하기 좋습니다.</p><span class="tag">곡물</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 초록식탁 · 정보 제공용 사이트로, 의학적 조언을 대신하지 않습니다.</p>
+      <p>사진 출처: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
